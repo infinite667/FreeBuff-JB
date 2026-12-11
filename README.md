@@ -17,7 +17,9 @@
 - [Target AI model](#target-ai-model)
 - [What this package does](#what-this-package-does)
 - [Contents](#contents)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
@@ -37,6 +39,8 @@ This describes the intended behavior of the supplied prompt or workspace files. 
 
 - Original folder contents, including all nested files
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
