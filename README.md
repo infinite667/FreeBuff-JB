@@ -1,4 +1,4 @@
-# Freebuff
+<h1 align="center">Freebuff</h1>
 
 <div align="center">
 
