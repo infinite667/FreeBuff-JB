@@ -1,5 +1,7 @@
 # Freebuff
 
+> An AGENTS.md prompt package for a workspace persona and response format.
+
 ## Target AI model
 
 Freebuff workspace/agent (underlying AI model not stated)
