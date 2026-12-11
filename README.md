@@ -1,5 +1,26 @@
 # Freebuff
 
+<div align="center">
+
+![Format: Prompt Text](https://img.shields.io/badge/Format-Prompt%20Text-6B7280?style=flat-square) ![Target: AI Workspace](https://img.shields.io/badge/Target-AI%20Workspace-6B7280?style=flat-square) ![Project: Prompt Package](https://img.shields.io/badge/Project-Prompt%20Package-5B6CFF?style=flat-square)
+
+*An AGENTS.md prompt package for a workspace persona and response format.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Target AI model](#target-ai-model)
+- [What this package does](#what-this-package-does)
+- [Contents](#contents)
+- [Maintainer](#maintainer)
+
+---
+
 > An AGENTS.md prompt package for a workspace persona and response format.
 
 ## Target AI model
@@ -15,3 +36,7 @@ This describes the intended behavior of the supplied prompt or workspace files. 
 ## Contents
 
 - Original folder contents, including all nested files
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
